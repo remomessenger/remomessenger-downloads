@@ -1,9 +1,16 @@
-# remomessenger-downloads
+# Remo Messenger — Direct Downloads
 
-Public direct download of the Remo Messenger Android APK only (source code remains private).
+## Latest Release: Build #67 (`2f963db`)
 
-## Latest Release — Build #66 (`c3820c33`)
-- **Direct Download (ZIP, resumable & multi-connection):** https://github.com/remomessenger/remomessenger-downloads/releases/download/remomessenger-build-52615825195/remomessenger-release.zip
-- **Architectures:** `arm64-v8a` + `armeabi-v7a`
-- **ZIP Size:** `43.56 MB` (`45,674,474` bytes) — SHA-256: `9a6597cf8dc71aca1990737ded852304fe0ba586f3591a232b8ca95150d109ee`
-- **Signed APK Inside ZIP:** `73.43 MB` (`76,994,286` bytes) — SHA-256: `f42fdeb0c07f4a8ee1b83232c30f134f6b3b50cc2d9a142c3f7a664cc680ce79`
+- **Direct ZIP Download (Multi-part / Resumable / Fast CDN):**
+  [https://github.com/remomessenger/remomessenger-downloads/releases/download/remomessenger-build-52770396285/remomessenger-release.zip](https://github.com/remomessenger/remomessenger-downloads/releases/download/remomessenger-build-52770396285/remomessenger-release.zip)
+- **Original APK Size:** `73.48 MB` (`armeabi-v7a` + `arm64-v8a`)
+- **Compressed ZIP Size:** `43.60 MB` (`-40.67%`)
+- **APK SHA-256:** `3f528e81b864f160007b7811544efeccd72254816317580970e8aa963112c5f7`
+- **ZIP SHA-256:** `56a78b6216f9509e8939a8ee96f2696e5c6356d698cf1de92b0565102498590a`
+
+### Highlights
+- Channels redesign with new-channels spotlight strip, instant creation visibility, search, and category filters
+- Upgraded channel publishing for images, videos, APK, PDF, ZIP, audio, and document files
+- Owner-managed paid/sponsored image or animated GIF promo banner (`top` or `bottom` placement)
+- Native Android status video trimmer for long videos
