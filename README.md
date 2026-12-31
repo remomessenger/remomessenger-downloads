@@ -1,9 +1,13 @@
-# Remo Messenger Downloads
+# Remo Messenger Releases
 
-أحدث نسخة موقّعة وجاهزة للتثبيت من تطبيق **ريمو ماسنجر** (ثنائية المعمارية: `armeabi-v7a` + `arm64-v8a`):
+## Latest Release (Build #71)
 
-- **الإصدار:** Build #70 (`3e31014`)
-- **رابط التحميل المباشر:** [remomessenger-release.zip](https://github.com/remomessenger/remomessenger-downloads/releases/download/remomessenger-build-52993024538/remomessenger-release.zip)
-- **حجم الملف المضغوط:** `43.63 MB` (مضغوط من `73.56 MB`)
-- **ZIP SHA-256:** `527c340af5e480d76d2401d7dc09583fc985ff58c516a3fad3eeeb7d85518deb`
-- **APK SHA-256:** `3f0ce45c79ca410e7cfd9e9bbdabede6971ec4682950259e77b13f23df5bff8e`
+- **Download ZIP (No Login, Multi-connection & Resume Supported):**
+  https://github.com/remomessenger/remomessenger-downloads/releases/download/remomessenger-build-53006082543/remomessenger-release.zip
+- **Commit:** `eadbce7`
+- **Architectures:** `arm64-v8a`, `armeabi-v7a`
+- **OTA Updates:** Enabled (self-hosted on Vercel, runtimeVersion `1.0.0`)
+- **APK Size:** 77.08 MB (`80,823,485` bytes)
+- **ZIP Size:** 47.02 MB (`49,306,370` bytes)
+- **APK SHA-256:** `0f05e6a93ffdcc9876dd84cdbf78fd0fdcffb0fd39d2066d0dda96b5f4b28b1c`
+- **ZIP SHA-256:** `a1b8cc5b9a85b6dd49cbf5e053221ab257f8e4ab666c5edd292b1815c4557c82`
